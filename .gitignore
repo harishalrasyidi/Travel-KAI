@@ -1,0 +1,35 @@
+# Python virtual environment
+venvkai/
+venvkai/*
+venvkai/Lib/
+venvkai/Scripts/
+venvkai/Include/
+venvkai/pyvenv.cfg
+
+# Python bytecode
+*.py[cod]
+__pycache__/
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# API Keys and Secrets
+*.pem
+*.key
+*.env
